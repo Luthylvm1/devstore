@@ -1,0 +1,225 @@
+:root {
+  --cor-destaque: #1bdd93;
+  --cor-destaque-secundaria: #8179cf;
+  --cor-texto-branco: #ffffff;
+
+  --cor-cinza-claro:  #ffffffe3;
+  --cor-cinza-escuro: #4d5156;
+
+  --background-primario: #282a36;
+  --cor-bordas: #343746;
+  --background-header: #191a21;
+  --background-box: #22242a;
+
+  --background-cards: #f5f5f5;
+
+  --gradiente-cores-destaque: linear-gradient(135deg, var(--cor-destaque)30%, var(--cor-destaque-secundaria)70%);
+
+  --padding-sections: padding: clamp(60px, 5vw, 100px);
+}
+@media (max-width: 680px) {
+ 
+  /*------ HERO -----*/  
+  .hero-conteudo {
+    width: 92%;
+    min-height: 430px;
+
+    background-image: url("../../assets/imagens/banner-hero-mobile.png");
+    background-size: cover;
+    background-position: center;    
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+
+    padding: 20px;
+   
+  }
+
+  .hero-infos {
+    width: 100%;
+    height: auto;
+
+    margin: 0;
+
+    display: flex;
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero-titulo {
+    font-size: 2.8rem;
+  }
+
+  .hero-infos p {
+    font-size: 0.7rem;
+    margin-bottom: 20px;
+  }
+
+  .btn-hero {
+    margin-top: 0px;
+    width: 200px;
+    margin-bottom: 10px;
+  }
+
+  /*------ PRODUTOS -----*/
+  .produtos {
+    padding: 20px 15px;
+  }
+
+  .grid-produtos {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .sessao-produtos {
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px 20px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .titulo-sessao {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;   
+    gap: 25px;
+    margin: 40px 0;
+    margin-bottom: 30px;    
+    padding: 20px 20px;
+  }
+
+  .paragrafo-sessao {
+    font-size: 0.6rem;   
+  }
+
+  .titulo-sessao h2 {
+    font-size: 1.7rem;
+  }
+  /*--- PESQUISAR PRODUTOS ---*/
+
+  .buscar {
+    width: 100%;
+  }
+
+  .total-produtos h2 {
+    font-size: 0.8rem;
+    font-weight: 300;
+  }
+
+  .total-produtos span {
+    font-size: 1rem;
+  }
+
+  /*--- NOTIFICAÇÃO ---*/
+  .box-notificacao {
+    width: calc(200);
+    max-width: 360px;
+
+    left: 12%;
+    right: auto;
+
+    top: auto;
+    bottom: 30px;
+    transform: translateY(-50%, -100px);
+  }
+
+  .box-notificacao.ativa {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(-50%, 0);
+  }
+
+  .lista-produtos {
+    grid-template-columns: 1fr;
+   
+   
+}
+
+  /*--- SOBRE A DEVSTORE ---*/
+
+  .titulo-sessao {
+    margin-bottom: 0px;
+    margin-top: 20px;
+  }
+  .sobre {
+    padding: 10px 20px;
+  }
+ 
+  .texto-sessao-sobre {
+    width: 90%;
+    text-align: center;
+    font-size: 2rem;    
+    text-align: center;
+    
+  }  
+ 
+  .conteudo-sobre {     
+    gap: 30px;    
+  }
+
+  .texto-sobre {    
+    margin-top: 0px;
+  }
+
+  .devstore-sobre {    
+    width: 100%;   
+    font-size: 0.9rem;
+    text-align: justify;     
+    line-height: 1.7;
+       
+  }
+
+  .paragrafo-sobre {    
+    font-size: .9rem;    
+    line-height: 1.6;
+  }
+
+  .imagem-sobre img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    margin-top: 20px;
+  }
+
+  .logos {
+ gap:5px;
+  width: 100%;
+  
+}
+
+.logo-marcas {
+  width: 30px; 
+}
+ 
+.seta-home {
+  display: none;
+
+  bottom: 50px;
+  right: 50px;
+}
+  /*--- FOOTER ---*/
+
+  .footer {
+    width: 100%;
+    font-size: 0.6rem;
+    padding: 10px 20px;
+  }
+
+  .footer p {   
+    font-size: 0.7rem;
+  }
+
+
+  .descricao {
+  font-size: .6rem;
+}
+
+.subtotal {  
+  font-size: .7rem;
+ 
+
+}
+}

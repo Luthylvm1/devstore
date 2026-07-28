@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="javascript/reveal.js" defer></script>
+
+    <!-- IMPORTANDO ESTILOS-->
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="CSS/menu.css" />
+    <link rel="stylesheet" href="CSS/box-notificacao.css" />
+    <link rel="stylesheet" href="CSS/cards.css" />
+    <link rel="stylesheet" href="CSS/contato.css" />
+    <link rel="stylesheet" href="CSS/footer.css" />
+    <link rel="stylesheet" href="CSS/modal.css" />
+
+    <!--RESPONSIVIDADES-->
+    <link rel="stylesheet" href="CSS/responsive/notebook.css" />
+    <link rel="stylesheet" href="CSS/responsive/tablet.css" />
+    <link rel="stylesheet" href="CSS/responsive/mobile.css" />
+
+    <title>Dev Store</title>
+  </head>
+
+  <body>
+    <!-- CABEÇALHO-->
+    <header class="cabecalho" id="home">
+      <div class="logo">
+        <a href="#home">
+          <div class="logo-favicon">
+            <i class="fa-solid fa-code" id="icone-logo"></i>
+          </div>
+
+          <div class="logo-infos">
+            <h1 class="logo-nome">
+              Dev<span class="span-gradiente">Store</span>
+            </h1>
+            <p>A Loja Virtual para Desenvolvedores</p>
+          </div>
+        </a>
+      </div>
+
+      <!-- MENU LINKS-->
+      <nav class="nav-links" id="nav-links">
+        <a href="#home" class="link">Home</a>
+        <a href="#produtos" class="link">Produtos</a>
+        <a href="#sobre" class="link">Sobre</a>
+        <a href="#contato" class="link">Contato</a>
+      </nav>
+
+      <!-- CARRINHO DE COMPRAS-->
+      <div class="carrinho-hamburg">
+        <div class="carrinho" id="carrinho">
+          <button
+            class="btn-carrinho"
+            id="btnCarrinho"
+            type="button"
+            aria-label="Abrir menu"
+            data-modal="modal-carrinho"
+          >
+            <i class="fa-solid fa-cart-plus" id="icone-carrinho"></i>
+
+            <h2>Carrinho</h2>
+
+            <span class="quantidade-carrinho" id="quantidade-carrinho">
+              <strong>0</strong>
+            </span>
+          </button>
+        </div>
+
+        <!-- MENU HAMBURGUER-->
+
+        <div class="menu-hamburguer">
+          <div class="hamburguer">
+            <i class="fa-solid fa-bars" id="hamburguer"></i>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO SECTION-->
+
+      <section class="hero">
+        <!-- HERO BANNER-->
+
+        <div class="hero-conteudo efeito-hero">
+          <div class="hero-infos">
+            <h2 class="hero-titulo">
+              Os melhores produtos para o seu
+              <span class="span-gradiente">Setup...</span>
+            </h2>
+
+            <p>
+              Uma grande variedade de produtos que vão fazer o seu setup
+              melhorar ainda mais...
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRODUTOS SECTION-->
+
+      <section id="produtos" class="sessao-produtos">
+        <!-- TITULO SESSÃO-->
+
+        <div class="titulo-sessao">
+          <div class="efeito-titulo-site">
+            <span class="devstore-nome">DEV STORE</span>
+
+            <h2 class="texto-sessao">Produtos em Destaque</h2>
+
+            <p class="paragrafo-sessao">
+              Escolha os melhores esquipamentos para melhorar o seu Setup!
+            </p>
+          </div>
+
+          <!-- INPUT DE BUSCA-->
+
+          <div class="buscar efeito-buscar">
+            <i class="fa-solid fa-magnifying-glass" id="buscar-icone"></i>
+
+            <input
+              type="text"
+              placeholder="Buscar Produtos..."
+              id="input-buscar"
+            />
+          </div>
+
+          <!-- CONTADOR DE PRODUTOS-->
+
+          <div class="total-produtos efeito-total-produtos">
+            <span class="numero-contador-produtos" id="total-produtos"
+              ><strong>6</strong></span
+            >
+            <h2>Produtos</h2>
+          </div>
+        </div>
+        <hr />
+        <br /><br />
+
+        <!-- GRID CARD DE PRODUTOS-->
+
+        <div class="grid-produtos efeito-produtos">
+          <div id="lista-produtos" class="lista-produtos"></div>
+        </div>
+
+        <br /><br />
+        <hr />
+      </section>
+
+      <!-- SESSÃO DE PRODUTOS-->
+
+      <section class="sessao-produtos">
+        <!-- TITULO SESSÃO MARCAS PARCEIRAS-->
+        <div class="titulo-sessao">
+          <div class="efeito-titulo-marcas">
+            <span class="devstore-nome">DEV STORE</span>
+
+            <h2 class="texto-sessao">Marcas Parceiras</h2>
+
+            <p class="paragrafo-sessao">
+              As melhores marcas você encontra aqui!
+            </p>
+          </div>
+        </div>
+
+        <!-- LOGOS PARCEIROS-->
+        <div class="logos efeito-logos">
+          <img
+            class="logo-marcas"
+            src="./assets/imagens/logos-parceiros/nvidia-logo-0.png"
+            alt="logo nvidia"
+          />
+          <img
+            class="logo-marcas"
+            src="./assets/imagens/logos-parceiros/intel-logo.png"
+            alt="logo intel"
+          />
+          <img
+            class="logo-marcas"
+            src="./assets/imagens/logos-parceiros/AMD-Logo.png"
+            alt="logo amd"
+          />
+          <img
+            class="logo-marcas"
+            src="./assets/imagens/logos-parceiros/logitech-logo.png"
+            alt="logo logitech"
+          />
+          <img
+            class="logo-marcas"
+            src="./assets/imagens/logos-parceiros/samsung-logo.png"
+            alt="logo samsung"
+          />
+          <img
+            class="logo-marcas"
+            src="./assets/imagens/logos-parceiros/logo-dell.png"
+            alt="logo dell"
+          />
+          <img
+            class="logo-marcas"
+            src="./assets/imagens/logos-parceiros/corsair-logo.png"
+            alt="logo corsair"
+          />
+          <img
+            class="logo-marcas"
+            src="./assets/imagens/logos-parceiros/logo-reddragon.png"
+            alt="logo logo-reddragon"
+          />
+        </div>
+      </section>
+
+      <!-- SOBRE SECTION -->
+      <section class="sobre" id="sobre">
+        <div class="conteudo-sobre">
+          <div>
+            <!-- TEXTOS SOBRE -->
+            <h2
+              class="texto-sessao-sobre efeito-titulo-sobre"
+              id="texto-sessao"
+            >
+              Sobre a Dev<span class="span-verde">Store...</span>
+            </h2>
+            <div class="texto-sobre efeito-texto-sobre">
+              <h3 class="devstore-sobre">
+                A <strong>DevStore</strong> nasceu com o objetivo de transformar
+                um projeto de estudos em uma experiência completa de e-commerce,
+                reunindo
+                <strong>conceitos modernos de desenvolvimento Front-End</strong>
+                em uma aplicação funcional, intuitiva e totalmente responsiva.
+                Inspirada nas principais lojas virtuais da atualidade, a
+                plataforma oferece uma
+                <strong>navegação fluida, design moderno</strong> e uma
+                interface desenvolvida para proporcionar uma
+                <strong>excelente experiência ao usuário</strong> em diferentes
+                dispositivos. Durante o desenvolvimento foram aplicados
+                conhecimentos de
+                <strong>HTML5, CSS3 e JavaScript,</strong> utilizando conceitos
+                como
+                <strong
+                  >manipulação do DOM, responsividade com Media Queries</strong
+                >, componentes reutilizáveis,
+                <strong
+                  >carrinho de compras, pesquisa dinâmica, notificações
+                  personalizadas e organização modular do código.</strong
+                >
+                Além disso, foram implementadas animações e interações que
+                tornam a navegação mais intuitiva e agradável.
+
+                <strong>Mais do que uma loja virtual</strong> fictícia, a
+                <strong>DevStore</strong> representa a aplicação prática dos
+                <strong
+                  >conhecimentos adquiridos em desenvolvimento web,</strong
+                >
+                demonstrando habilidades na criação de
+                <strong
+                  >interfaces modernas, organização de código, lógica de
+                  programação e construção de aplicações interativas,</strong
+                >
+                sempre seguindo boas práticas de
+                <strong>desenvolvimento Front-End.</strong>
+              </h3>
+
+              <p class="paragrafo-sobre efeito-paragrafo-sobre">
+                <strong
+                  >Uma grande variedade de produtos que vão fazer o seu setup
+                  melhorar ainda mais</strong
+                >
+              </p>
+            </div>
+          </div>
+
+          <!-- IMAGEM SOBRE -->
+          <div class="imagem-sobre efeito-imagem-sobre">
+            <img src="./assets/imagens/imagem-sobre.png" alt="imagem sobre" />
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTATO SECTION -->
+
+      <section class="contato" id="contato">
+        <form class="formulario">
+          <div class="box-formulario efeito-contato">
+            <div class="formulario-inputs">
+              <h2>Envie sua Mensagem para contato!</h2>
+
+              <div>
+                <h3>Nome:</h3>
+                <input
+                  class="input-nome"
+                  type="text"
+                  placeholder="Digite seu nome"
+                />
+              </div>
+
+              <div>
+                <h3>Celular:</h3>
+                <input
+                  class="input-celular"
+                  type="tel"
+                  placeholder="(00) 0000-0000"
+                />
+              </div>
+
+              <div>
+                <h3>Email:</h3>
+                <input
+                  class="input-email"
+                  type="email"
+                  placeholder="Digite seu email"
+                />
+              </div>
+
+              <div>
+                <h3>Digite sua mensagem</h3>
+                <textarea
+                  class="textarea"
+                  name="textarea"
+                  id="textarea"
+                ></textarea>
+              </div>
+              <button class="btnform" type="submit">Enviar</button>
+
+              <br />
+              <hr />
+              <br />
+
+              <div class="redes-sociais">
+                <h2>Nossas Redes Sociais</h2>
+
+                <div class="icones-redes">
+                  <a class="logo-redes-sociais" href="#"
+                    ><i class="fa-brands fa-instagram"></i
+                  ></a>
+                  <a class="logo-redes-sociais" href="#"
+                    ><i class="fa-brands fa-twitter"></i
+                  ></a>
+                  <a class="logo-redes-sociais" href="#"
+                    ><i class="fa-brands fa-linkedin"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </form>
+      </section>
+
+      <div class="detalhe-gradiente"></div>
+
+      <!-- MODAL CARRINHO DE COMPRAS-->
+
+      <dialog class="modal-carrinho" id="modalCarrinho">
+        <div class="modal-conteudo">
+          <div class="cabecalho-modal">
+            <div class="flex">
+              <i class="fa-solid fa-cart-plus icone-carrinho"> </i>
+
+              <h2 class="titulo-modal">MEU CARRINHO</h2>
+            </div>
+
+            <button type="button" class="fechar-modal" id="fecharModal">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+          </div>
+
+          <div class="produtos-lista-modal">
+            <div class="grid-carrinho">
+              <ul
+                id="lista-produtos-carrinho"
+                class="lista-produtos-carrinho"
+              ></ul>
+            </div>
+          </div>
+
+          <div class="total-carrinho">
+            <h2>Total:</h2>
+            <h2 id="total-carrinho">R$ 0,00</h2>
+          </div>
+
+          <button class="finalizar-compra">FINALIZAR COMPRA</button>
+        </div>
+      </dialog>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <h2 class="logo-nome">
+          <strong>Dev <span>Store</span></strong>
+        </h2>
+        <p>Projeto Desenvolvido com HTML, CSS e JavaScript</p>
+      </div>
+
+      <span>
+        Todos os direitos reservados - Luthy Vinícius (42) 99970-1441
+      </span>
+    </footer>
+
+    <a href="#home" class="seta-home" id="seta-home">
+      <i class="fa-solid fa-angle-up"></i>
+    </a>
+
+    <div class="box-notificacao sucesso" id="notificacao">
+      <div>
+        <span class="notificacao-icone">✓</span>
+      </div>
+
+      <div>
+        <h3 class="confirmacao-produto-carrinho" id="titulo-mensagem-carrinho">
+          Adicionado ao Carrinho!
+        </h3>
+
+        <p id="mensagem-notificacao">produto tala dicionado</p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

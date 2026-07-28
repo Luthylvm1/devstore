@@ -1,0 +1,167 @@
+:root {
+  --cor-destaque: #1bdd93;
+  --cor-destaque-secundaria: #8179cf;
+  --cor-texto-branco: #ffffff;
+
+  --cor-cinza-claro:  #ffffffe3;
+  --cor-cinza-escuro: #4d5156;
+
+  --background-primario: #282a36;
+  --cor-bordas: #343746;
+  --background-header: #191a21;
+  --background-box: #22242a;
+
+  --background-cards: #f5f5f5;
+
+  --gradiente-cores-destaque: linear-gradient(135deg, var(--cor-destaque)30%, var(--cor-destaque-secundaria)70%);
+
+  --padding-sections: padding: clamp(60px, 5vw, 100px);
+}
+
+
+@media (max-width: 1100px) { 
+ 
+  .sobre {
+    padding: 60px 8%;
+  }
+  .conteudo-sobre { 
+    flex-direction: column;      
+    
+  }
+  .texto-sessao {
+    text-align: center;
+    width: 100%; 
+    padding: 0;          
+  }
+
+  .devstore-sobre {
+    max-width: 800px; 
+    margin: 30px auto;
+    text-align: justify;    
+  }
+
+  .paragrafo-sobre  {
+    text-align: center;
+  }
+
+  .logos {
+  width: 100%;  
+  gap: 40px;
+  padding: 10px 0;
+  }
+
+
+.logo-marcas {
+  width: 100%;
+  max-width: 55px;   
+}
+
+
+}
+@media (max-width: 960px) {
+  .cabecalho {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+  }
+    
+
+  .link:hover {
+  color: var(--cor-destaque);
+  background-color: var(--background-primario);
+}
+
+.link.ativo {
+  color: var(--cor-destaque);
+  background-color: var(--background-primario);
+}
+
+  .logo {
+    font-size: 0.3rem;
+  }
+
+  .logo-nome {
+    font-size: 1.5rem;
+  }
+
+  .logo-infos p {
+    font-size: 0.45rem;
+  }
+
+  .hero-conteudo {
+    margin-top: 30px;
+    width: 85%;
+  }
+
+  /*------ MENU LINKS-----*/
+  .nav-links {
+    display: none;
+    flex-direction: column;
+
+    position: absolute;
+    top: 70px;
+    left: 0;
+
+    width: 100%;   
+
+    padding: 10px 0;
+    gap: 0px;
+    
+    background-color: var(--background-header);   
+    border-bottom: 2px solid var(--cor-destaque-secundaria);
+    
+  }
+    
+  
+  .nav-links.menu-aberto {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .nav-links .link {
+    width: 100%;
+    padding: 18px 30px;
+    display: block;   
+  }
+
+  .nav-links a:active {
+    background-color: var(--background-primario);
+    transition: all ease 0.3s;
+  }
+
+  /*------ CARRINHO -----*/
+
+  .carrinho h2 {
+    display: none;
+  }
+
+  /*------ MENU HAMBURGUER -----*/
+  #hamburguer {
+    display: block;
+    font-size: 28px;
+    cursor: pointer;
+  }
+
+   .logos {
+  width: 100%;  
+  gap: 30px;
+  padding: 10px 0;
+  }
+
+.logo-marcas {
+  width: 100%;
+  max-width: 50px; 
+  margin-bottom: 0px;  
+}
+
+.lista-produtos {  
+  grid-template-columns: repeat(2, 1fr);
+  }
+
+  .titulo-sessao {
+    margin-top: 10px;
+  }
+  
+}

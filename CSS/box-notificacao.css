@@ -1,0 +1,85 @@
+:root {
+  --cor-destaque: #1bdd93;
+  --cor-destaque-secundaria: #8179cf;
+  --cor-texto-branco: #ffffff;
+
+  --background-primario: #282a36;
+  --cor-bordas: #343746;
+  --background-header: #191a21;
+
+  --background-cards: #f5f5f5;
+
+  --padding-sections: padding: clamp(60px, 5vw, 100px);
+}
+/*---  NOTIFICAÇÃO ---*/
+
+
+
+.box-notificacao{
+  width: 300px;
+  height: 70px;
+
+  position: fixed;
+  right: 45px;
+  top: 100px;  
+ 
+  padding: 20px 20px;
+  border-radius: 10px;
+  
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  
+  z-index: 999;
+  
+  opacity: 0;
+  visibility: hidden;
+  
+  transform: translateX(100px);
+  transition: 0.35s;
+
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+}
+
+.box-notificacao.sucesso  {
+    background-color: #2bd458;
+}
+
+.box-notificacao.erro {  
+  background-color:red;  
+}
+
+.box-notificacao.erro .notificacao-icone {
+    background-color: white;
+    color: red;
+}
+
+
+
+.box-notificacao.ativa {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0);
+}
+
+.box-notificacao h3 {
+  color: var(--cor-texto-branco);
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.box-notificacao p {
+  font-size: 12px;
+  color: var(--cor-texto-branco);
+}
+
+.notificacao-icone {
+  color: #2bd458;
+  font-weight: bold;
+  font-size: 1.6rem;
+  background-color:var(--background-header);
+  padding: 5px 12px;
+  border-radius: 50px;
+}
+
+

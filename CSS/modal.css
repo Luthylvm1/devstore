@@ -1,0 +1,261 @@
+
+:root {
+  --cor-cinza-escuro: #232732;
+  --cor-laranja: #E26000;
+  --cor-fundo-bco: #F9FAFC;
+  --cor-bordas-modal: #E5E6E8;
+  --cor-titulos-produtos:  #232732;
+
+   /* Border Radius */
+
+  --raio-pequeno: 8px;
+  --raio-medio: 10px;
+  --raio-grande: 16px;
+
+  --raio-botao-redondo: 50px;
+
+  /* Espaçamentos */
+ --espaco-xs: 8px;
+ --espaco-sm: 16px;
+ --espaco-md: 24px;
+ --espaco-lg: 40px;
+ --espaco-xl: 60px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.flex{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px; 
+ 
+}
+
+.icone-carrinho{
+  color: var(--cor-laranja);
+  font-size: 1.4rem;
+}
+.modal-carrinho {
+    width: 95%; 
+    max-width: 470px;
+    max-height: 85vh;    
+    border:none;
+    border-radius: var(--raio-medio);
+    padding: 1rem;
+    margin: auto;          
+    background-color:var(--cor-fundo-bco);
+    border: solid 2px var(--cor-bordas-modal);
+    box-shadow: 9px 12px 20px 3px rgba(0, 0, 0, 0.20); 
+     
+}
+
+.modal-carrinho::backdrop {
+  background: rgba(0, 0, 0, 0.40);
+  backdrop-filter: blur(3px);
+}
+
+.cabecalho-modal {
+  display: flex;
+  width: 100%;  
+  justify-content: space-between;
+  margin-bottom: var(--espaco-sm);
+  border-bottom: solid 2px var(--cor-bordas-modal); 
+  padding: 10px 0; 
+ 
+}
+
+.titulo-modal{
+  font-size: 1.2rem;
+  color: #232732;
+  font-weight: 600;
+}
+
+.fechar-modal {  
+  font-size: 1.2rem;   
+  border: none;
+  color: var(--cor-titulos-produtos);
+  background-color: transparent;
+  cursor: pointer;
+  
+}
+
+.produtos-lista-modal {  
+  display: flex;
+ flex-direction: column;
+ gap: 20px;
+  width: 100%;
+  max-width: 800px;
+  box-sizing: border-box;   
+  
+  height: auto;
+  
+  overflow: auto;
+  flex: 1;
+  
+}
+
+
+.finalizar-compra {
+  width: 100%;
+  padding: .8rem;
+  border-radius: 5px;
+  font-weight: 700;  
+  background-color:var(--cor-laranja);
+  border:none;
+  color: var(--cor-texto-branco);
+  margin-top: var(--espaco-sm);
+  cursor: pointer;
+  transition: ease .3s;
+}
+
+.finalizar-compra:hover {
+  background-color:rgb(165, 70, 3);
+  transform:scale(1.02);
+}
+
+.total-carrinho {
+  display: flex;
+  justify-content: space-between;
+  font-size: .7rem;
+  font-weight: 600;
+  color: var(--cor-cinza-escuro);
+}
+
+/*----LISTA PRODUTOS CARRINHO ---*/
+.item-carrinho { 
+  width: 100%;     
+  display: flex;
+  gap: 10px;
+  height: auto;
+  margin-bottom: var(--espaco-sm);
+  padding: .5rem;  
+  background-color: var(--cor-fundo-bco);
+  border: solid 2px var(--cor-bordas-modal) ;
+  box-shadow: 3px 3px 3px 2px rgba(0,0,0,0.03); 
+ }
+
+.imagem {   display: flex;
+  align-items: center;
+  border: solid 1px var(--cor-bordas-modal);
+  padding: 5px 10px;
+  border-radius: var(--raio-pequeno);  
+}
+
+.foto-produto-carrinho {
+  width: 3rem;
+  height: 3rem;
+  object-fit:contain;
+  
+
+}
+.infos-produto {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  
+}
+.titulo-produto-carrinho { 
+  color:var(--cor-titulos-produtos);
+  font-size: 1rem;
+  margin-bottom: 3px;
+  
+  
+}
+
+.descricao {
+  font-size: .7rem;
+  color: var(--cor-cinza-escuro);
+  width: 100%;
+  max-width: 250px;  
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  margin-bottom: 3px;
+  
+}
+
+
+
+.valor-unidade {
+   font-size: .6rem;
+  color: var(--cor-cinza-escuro);
+  font-weight: 600;
+  margin-top: 2px;
+}
+
+.quantidade-num {
+   font-size: .6rem;
+  color: var(--cor-cinza-escuro);
+  font-weight: 600;
+  margin-top: 2px;
+  color: var(--cor-laranja);
+}
+
+.quantidade {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;    
+  width: 100%; 
+   
+}
+
+.quantidade-botao {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;    
+  text-align: center;
+  width: 100%;   
+  margin-top: var(--espaco-xs);
+ 
+}
+.quantidade-produto {
+  font-weight: 700;
+  color: var(--cor-cinza-escuro);
+  font-size: .7rem;
+}
+
+.btn-add {
+  width: 25px;
+  height: 1rem;
+  background-color:black;
+  border:none;
+  border-radius: 2px;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: .8rem;
+  transition: ease .3s;
+}
+
+.btn-add:hover {
+  background-color:rgb(165, 70, 3);
+  
+}
+
+.flex-btn-add {   
+  border-radius: var(--raio-pequeno);
+  display: flex;
+  align-items: center;
+  gap: 5px;  
+  
+}
+
+.lixeira {
+  font-size: .9rem;
+  color: var(--cor-titulos-produtos);
+  cursor: pointer;
+  margin-left: 5px
+}
+
+
+
+
+
+
+
+

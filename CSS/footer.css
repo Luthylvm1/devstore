@@ -1,0 +1,44 @@
+:root {
+  --cor-destaque: #1bdd93;
+  --cor-destaque-secundaria: #8179cf;
+  --cor-texto-branco: #ffffff;
+
+  --cor-cinza-claro:  #ffffffe3;
+
+  --background-primario: #282a36;
+  --cor-bordas: #343746;
+  --background-header: #191a21;
+
+  --background-cards: #f5f5f5;
+
+  --gradiente-cores-destaque: linear-gradient(135deg, var(--cor-destaque)30%, var(--cor-destaque-secundaria)70%);
+
+  --padding-sections: padding: clamp(60px, 5vw, 100px);
+}
+
+
+/*--- FOOTER ---*/
+.footer {
+  width: 100%;
+  height: auto;
+  background-color: var(--background-header);
+  padding: 40px 25%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  color: var(--cor-destaque-secundaria);
+  font-size: 0.6rem; 
+}
+
+.footer h2 {
+  color: var(--cor-texto-branco);
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.footer p {
+  color: var(--cor-texto-branco);
+  font-size: 0.8rem;
+}
